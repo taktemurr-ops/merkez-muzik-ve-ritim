@@ -13,76 +13,76 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_gunluk_ritim:
     git:
       url: https://github.com/taktemurr-ops/oyun-gunluk-ritim
-      ref: a5c7e3c4227e765d4b3aa5836167885135ca78b9
+      ref: 2f922ad55901f5189fa6d55f0244b5948eeec0d0
   oyun_nota_karolari:
     git:
       url: https://github.com/taktemurr-ops/oyun-nota-karolari
-      ref: e70929bcd2d5a3a0780a2b3826227309e9cfda62
+      ref: dd70b00aded177ca0cfcda02f0aabc4d4a72ee57
   oyun_ritim_vurusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-vurusu
-      ref: 6e9f4dc274e70952ad2302e55f8a1749bc00d29c
+      ref: 0e98099fdd07a8e04729b3071100defa6eb3c638
   oyun_davul_dersi:
     git:
       url: https://github.com/taktemurr-ops/oyun-davul-dersi
-      ref: c32d53c4c20d9e58511e5ea8440638c151413ba7
+      ref: 92f130e64cbc3fc86b0b3bc128f766d09fedfbb1
   oyun_ezgi_bahcesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ezgi-bahcesi
-      ref: ddd38c5d772eb7518ed068f1d885ff8403c02d08
+      ref: 8fbfccb27327e1f5e4ebe3599a7649512adf3ff3
   oyun_kulak_egitimi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kulak-egitimi
-      ref: 4f2a3fc78aeaaf4cd70284cf4ca26e24e9f179ec
+      ref: fc3967216750f6b03bd17012981189beaea7b77a
   oyun_ritim_diktesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-diktesi
-      ref: e2a2812aced73668932c8d4580ebbdcb007db840
+      ref: 10bf038c8ec47c662b8974bc5b2b31dd86fa6fb2
   oyun_ton_tutma:
     git:
       url: https://github.com/taktemurr-ops/oyun-ton-tutma
-      ref: 66629ebb560f4cae190271ebaa87543e211cb02d
+      ref: 6977856a75da6178a0a760f2c496dcdd88385b7e
   oyun_makam_yolculugu:
     git:
       url: https://github.com/taktemurr-ops/oyun-makam-yolculugu
-      ref: 83e7e53b37dd8768710cb10f036ce156632ea214
+      ref: 192ddea4d19f55fe6c248fc49db2b3d377c72da0
   oyun_akort:
     git:
       url: https://github.com/taktemurr-ops/oyun-akort
-      ref: 43655b82ff0dd2faedf1e9a47a225d1ab809831f
+      ref: ae46d39eaccff0769859792ccde77d25be8787a0
   oyun_gitar_akorlari:
     git:
       url: https://github.com/taktemurr-ops/oyun-gitar-akorlari
-      ref: dab17ca54cfc7cbe674ea88a6861a7430a336ddb
+      ref: 67d958ada449e8e90ee606b73f71beaa51d3d9f5
   oyun_nota_ogrenme:
     git:
       url: https://github.com/taktemurr-ops/oyun-nota-ogrenme
-      ref: f6b86415db18252380b4426776f364925f5b8346
+      ref: e9b27e3e0bfef61acb061d24373e9fa1b51c1077
   oyun_melodi_hafizasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-melodi-hafizasi
-      ref: ab780e2e68a6d6959b4d177f4b9460ada02a0f7b
+      ref: 32beaf701246229fe07551d724065d7cba439ade
   oyun_ritim_kosusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-kosusu
-      ref: 9c6116069ef1f02d3f6bf6063cdc6789eda17b73
+      ref: 9bb8c37d9322f598c5df42b0f60056c03f401aa4
   oyun_usul_ve_tala:
     git:
       url: https://github.com/taktemurr-ops/oyun-usul-ve-tala
-      ref: 2ecdb8562b888662b21a5707cd7dcfa67c6ee7fd
+      ref: fbe1a110096ba50a6bf74b7e62e9599dec4d99d3
   oyun_kalimba_gamelan:
     git:
       url: https://github.com/taktemurr-ops/oyun-kalimba-gamelan
-      ref: 6e4cd951d5378626626cc85ece325f1e5209bd30
+      ref: 7e704afa4fe86968f55751c0e07bf587db5016b3
   oyun_melodi_bulmacasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-melodi-bulmacasi
-      ref: b9c125c451ffbcf4087cbf48f51fc8515649f337
+      ref: fe5d1de9fb542f1da9a511c43fac30a47e3b082d
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -96,11 +96,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   muzik_motoru:
     git:
       url: https://github.com/taktemurr-ops/muzik-motoru
-      ref: c585b95d83dbb7b1122e1865d3c47c082201f3e4
+      ref: db723721c7c2cda329285399ffb3ea646de9ed43
 
 dev_dependencies:
   flutter_test:
