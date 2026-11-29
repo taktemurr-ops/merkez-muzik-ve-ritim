@@ -1,6 +1,6 @@
 # Müzik ve Ritim · Music & Rhythm (merkez-muzik-ve-ritim)
 
-Müzik ve Ritim ailesinin **merkez uygulaması**: 17 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [muzik-motoru](https://github.com/taktemurr-ops/muzik-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core).
+Müzik ve Ritim ailesinin **merkez uygulaması**: 18 oyunu tek mağaza uygulamasında toplar. Her oyun kendi deposundadır; ortak motor [muzik-motoru](https://github.com/taktemurr-ops/muzik-motoru), ortak çekirdek [studio-core](https://github.com/taktemurr-ops/studio-core).
 
 Telifli şarkı yoktur: Nota Karoları'ndaki klasikler 1929 öncesi eserler ve halk ezgileridir, diğer bütün ezgi ve ritimler oyun içinde üretilir. Sesler (piyano, gitar akorları, davul ve darbuka, metronom) `tool/generate_assets.py` ile kodla sentezlenir.
 
@@ -23,5 +23,6 @@ Telifli şarkı yoktur: Nota Karoları'ndaki klasikler 1929 öncesi eserler ve h
 | Usul ve Tala | [oyun-usul-ve-tala](https://github.com/taktemurr-ops/oyun-usul-ve-tala) |
 | Kalimba ve Gamelan | [oyun-kalimba-gamelan](https://github.com/taktemurr-ops/oyun-kalimba-gamelan) |
 | Melodi Bulmacası | [oyun-melodi-bulmacasi](https://github.com/taktemurr-ops/oyun-melodi-bulmacasi) |
+| Beat Yapıcı | [oyun-beat-yapici](https://github.com/taktemurr-ops/oyun-beat-yapici) |
 
 Test APK: https://github.com/taktemurr-ops/merkez-muzik-ve-ritim/releases/download/test/merkez-muzik-ve-ritim.apk

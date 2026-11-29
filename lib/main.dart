@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:oyun_akort/oyun_akort.dart';
+import 'package:oyun_beat_yapici/oyun_beat_yapici.dart';
 import 'package:oyun_davul_dersi/oyun_davul_dersi.dart';
 import 'package:oyun_ezgi_bahcesi/oyun_ezgi_bahcesi.dart';
 import 'package:oyun_gitar_akorlari/oyun_gitar_akorlari.dart';
@@ -116,6 +117,7 @@ final hubConfig = HubConfig(
     usulTalaConfig,
     kalimbaGamelanConfig,
     melodiBulmacasiConfig,
+    beatYapiciConfig,
   ],
   starters: ['oyun-gunluk-ritim', 'oyun-nota-karolari', 'oyun-davul-dersi'],
   covers: const {
@@ -136,6 +138,7 @@ final hubConfig = HubConfig(
     'oyun-usul-ve-tala': GameCover('usulc'),
     'oyun-kalimba-gamelan': GameCover('kalimbac'),
     'oyun-melodi-bulmacasi': GameCover('melpuzc'),
+    'oyun-beat-yapici': GameCover('ek6beat'),
   },
   defaultCover: const GameCover('beatc', v: 1),
   sections: [
@@ -212,7 +215,7 @@ final hubConfig = HubConfig(
           'Chơi',
           'Tumugtog',
         ],
-        ids: ['oyun-nota-karolari', 'oyun-ritim-vurusu', 'oyun-davul-dersi', 'oyun-ezgi-bahcesi', 'oyun-ritim-kosusu', 'oyun-usul-ve-tala', 'oyun-kalimba-gamelan']),
+        ids: ['oyun-nota-karolari', 'oyun-ritim-vurusu', 'oyun-davul-dersi', 'oyun-ezgi-bahcesi', 'oyun-ritim-kosusu', 'oyun-usul-ve-tala', 'oyun-kalimba-gamelan', 'oyun-beat-yapici']),
     HubSection(
         title: [
           'Öğren',

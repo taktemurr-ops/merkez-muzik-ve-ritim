@@ -22,6 +22,7 @@ void main() {
       'oyun-usul-ve-tala',
       'oyun-kalimba-gamelan',
       'oyun-melodi-bulmacasi',
+      'oyun-beat-yapici',
     ]);
     final all = hubConfig.allGames.map((g) => g.gameId).toList();
     expect(all.length, ids.length + 0);
