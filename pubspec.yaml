@@ -86,7 +86,7 @@ dependencies:
   oyun_beat_yapici:
     git:
       url: https://github.com/taktemurr-ops/oyun-beat-yapici
-      ref: 1cf1c988cb5a57d700c2b2ff2c08f79557677223
+      ref: 75d783eb37741879b14fe21bc9cefc3adf81c596
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -104,7 +104,7 @@ dependency_overrides:
   muzik_motoru:
     git:
       url: https://github.com/taktemurr-ops/muzik-motoru
-      ref: b134f6a1fa634cc61ca4478aeddba3b6c4188a85
+      ref: 08b3cf533237da0046fc7117a630d817a9d3ad5a
 
 dev_dependencies:
   flutter_test:
