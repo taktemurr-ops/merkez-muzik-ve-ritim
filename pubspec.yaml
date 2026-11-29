@@ -104,7 +104,7 @@ dependency_overrides:
   muzik_motoru:
     git:
       url: https://github.com/taktemurr-ops/muzik-motoru
-      ref: 6053dd23ebb5951531f0987a6101013bba5887e5
+      ref: 823131a0e549d04ce2a704e5e407d1a65cf08fb5
 
 dev_dependencies:
   flutter_test:
