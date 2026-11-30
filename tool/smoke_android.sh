@@ -113,6 +113,9 @@ T 20 adb shell wm size | tr '\n' ' '; T 20 adb shell wm density | tr '\n' ' '; e
 for p in com.google.android.gm com.google.android.youtube com.google.android.apps.maps com.android.chrome; do
   T 20 adb shell pm disable-user --user 0 "$p" > /dev/null 2>&1 || true
 done
+T 20 adb shell getprop ro.debuggable
+T 20 adb shell "echo '_ --disable-gpu --disable-gpu-compositing' > /data/local/tmp/webview-command-line" || true
+T 20 adb shell cat /data/local/tmp/webview-command-line || true
 T 240 adb install -r -g "$APK" || hang "install"
 T 30 adb logcat -c || true
 # Emülatör düşerse son durumu görebilmek için canlı logcat ve nabız kaydı.
