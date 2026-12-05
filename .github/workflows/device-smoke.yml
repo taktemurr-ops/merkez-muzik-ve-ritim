@@ -73,31 +73,6 @@ jobs:
           fi
       # Emülatöre yer açmak için derlemeden kalan Gradle/Kotlin süreçleri durdurulur
       # (ana makinede bellek yetmezse emülatör sessizce öldürülüyor).
-      # Öykünücü sürümü sabit: 36.x kararlı kanal (37.3.10'da oyun merkezlerinde qemu SIGSEGV).
-      - name: Pin Android emulator version
-        id: emupin
-        run: |
-          set -e
-          curl -sfL https://dl.google.com/android/repository/repository2-3.xml -o /tmp/repo.xml
-          python3 - 36 > /tmp/emu.txt <<'PY'
-          import re, sys
-          want = sys.argv[1]
-          s = open('/tmp/repo.xml').read()
-          best = None
-          for m in re.finditer(r'<remotePackage path="emulator">(.*?)</remotePackage>', s, re.S):
-              b = m.group(1)
-              r = re.search(r'<major>(\d+)</major>\s*<minor>(\d+)</minor>\s*<micro>(\d+)</micro>', b)
-              ch = re.search(r'channelRef ref="channel-(\d)"', b)
-              u = re.findall(r'emulator-linux_x64-(\d+)\.zip', b)
-              v = tuple(int(x) for x in r.groups()) if r else None
-              print('emulator', v, 'channel', ch.group(1) if ch else '?', u, file=sys.stderr)
-              if v and str(v[0]) == want and ch and ch.group(1) == '0' and u:
-                  if best is None or v > best[0]:
-                      best = (v, u[0])
-          print(best[1] if best else '')
-          PY
-          b=$(cat /tmp/emu.txt); echo "seçilen derleme: $b"; test -n "$b"
-          echo "build=$b" >> "$GITHUB_OUTPUT"
       - name: Free host memory for the emulator
         run: |
           (cd android && ./gradlew --stop) > /dev/null 2>&1 || true
@@ -115,7 +90,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          emulator-build: ${{ steps.emupin.outputs.build }}
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -154,7 +129,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          emulator-build: ${{ steps.emupin.outputs.build }}
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -185,7 +160,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          emulator-build: ${{ steps.emupin.outputs.build }}
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
@@ -214,7 +189,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          emulator-build: ${{ steps.emupin.outputs.build }}
+          emulator-build: "14472402"
           api-level: 34
           target: google_apis
           arch: x86_64
