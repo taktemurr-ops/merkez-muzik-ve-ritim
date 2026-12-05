@@ -402,4 +402,7 @@ if __name__ == "__main__":
     android_backup()
     ios()
     web()
+    # Başlatıcıdaki ad cihaz diline göre (33 dil, mağaza başlıklarından).
+    import localize_names
+    localize_names.main()
     print("platform folders patched")
