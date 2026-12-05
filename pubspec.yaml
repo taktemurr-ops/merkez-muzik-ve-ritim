@@ -18,75 +18,75 @@ dependencies:
   oyun_gunluk_ritim:
     git:
       url: https://github.com/taktemurr-ops/oyun-gunluk-ritim
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 2f922ad55901f5189fa6d55f0244b5948eeec0d0
   oyun_nota_karolari:
     git:
       url: https://github.com/taktemurr-ops/oyun-nota-karolari
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: dd70b00aded177ca0cfcda02f0aabc4d4a72ee57
   oyun_ritim_vurusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-vurusu
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 0e98099fdd07a8e04729b3071100defa6eb3c638
   oyun_davul_dersi:
     git:
       url: https://github.com/taktemurr-ops/oyun-davul-dersi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 92f130e64cbc3fc86b0b3bc128f766d09fedfbb1
   oyun_ezgi_bahcesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ezgi-bahcesi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 8fbfccb27327e1f5e4ebe3599a7649512adf3ff3
   oyun_kulak_egitimi:
     git:
       url: https://github.com/taktemurr-ops/oyun-kulak-egitimi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: fc3967216750f6b03bd17012981189beaea7b77a
   oyun_ritim_diktesi:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-diktesi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 10bf038c8ec47c662b8974bc5b2b31dd86fa6fb2
   oyun_ton_tutma:
     git:
       url: https://github.com/taktemurr-ops/oyun-ton-tutma
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 6977856a75da6178a0a760f2c496dcdd88385b7e
   oyun_makam_yolculugu:
     git:
       url: https://github.com/taktemurr-ops/oyun-makam-yolculugu
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 192ddea4d19f55fe6c248fc49db2b3d377c72da0
   oyun_akort:
     git:
       url: https://github.com/taktemurr-ops/oyun-akort
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: ae46d39eaccff0769859792ccde77d25be8787a0
   oyun_gitar_akorlari:
     git:
       url: https://github.com/taktemurr-ops/oyun-gitar-akorlari
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 67d958ada449e8e90ee606b73f71beaa51d3d9f5
   oyun_nota_ogrenme:
     git:
       url: https://github.com/taktemurr-ops/oyun-nota-ogrenme
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: e9b27e3e0bfef61acb061d24373e9fa1b51c1077
   oyun_melodi_hafizasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-melodi-hafizasi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 32beaf701246229fe07551d724065d7cba439ade
   oyun_ritim_kosusu:
     git:
       url: https://github.com/taktemurr-ops/oyun-ritim-kosusu
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 9bb8c37d9322f598c5df42b0f60056c03f401aa4
   oyun_usul_ve_tala:
     git:
       url: https://github.com/taktemurr-ops/oyun-usul-ve-tala
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: fbe1a110096ba50a6bf74b7e62e9599dec4d99d3
   oyun_kalimba_gamelan:
     git:
       url: https://github.com/taktemurr-ops/oyun-kalimba-gamelan
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 7e704afa4fe86968f55751c0e07bf587db5016b3
   oyun_melodi_bulmacasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-melodi-bulmacasi
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: fe5d1de9fb542f1da9a511c43fac30a47e3b082d
   oyun_beat_yapici:
     git:
       url: https://github.com/taktemurr-ops/oyun-beat-yapici
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: 75d783eb37741879b14fe21bc9cefc3adf81c596
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -104,7 +104,7 @@ dependency_overrides:
   muzik_motoru:
     git:
       url: https://github.com/taktemurr-ops/muzik-motoru
-      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
+      ref: ad8a805e6641e70afe2eef7b1ec2b9caa1975102
 
 dev_dependencies:
   flutter_test:
