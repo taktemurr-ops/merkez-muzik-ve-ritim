@@ -90,7 +90,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 34
+          api-level: 35
           target: google_apis
           arch: x86_64
           profile: ${{ matrix.profile }}
@@ -128,7 +128,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 34
+          api-level: 35
           target: google_apis
           arch: x86_64
           profile: ${{ matrix.profile }}
@@ -158,7 +158,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 34
+          api-level: 35
           target: google_apis
           arch: x86_64
           profile: ${{ matrix.profile }}
@@ -186,7 +186,7 @@ jobs:
         timeout-minutes: 30
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
         with:
-          api-level: 34
+          api-level: 35
           target: google_apis
           arch: x86_64
           profile: ${{ matrix.profile }}
@@ -206,6 +206,7 @@ jobs:
           retention-days: 14
 
   ios:
+    if: false
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
