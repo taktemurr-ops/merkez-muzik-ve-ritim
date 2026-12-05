@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: afb50fc564f65c5590f4f29f035b06479409bff3
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_gunluk_ritim:
     git:
@@ -100,7 +100,7 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: afb50fc564f65c5590f4f29f035b06479409bff3
   muzik_motoru:
     git:
       url: https://github.com/taktemurr-ops/muzik-motoru
