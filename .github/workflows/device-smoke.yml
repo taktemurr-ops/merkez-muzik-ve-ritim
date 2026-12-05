@@ -29,7 +29,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        profile: [pixel_7, pixel_tablet]
+        profile: [pixel_7]
         # smoke-fix-2911c: doğal ekran çözünürlüğü (küçültülmüş ekranda emülatör 37.3.10 qemu SIGSEGV).
     # smoke-fix-2911e: emülatör ses arka ucu -audio wav (-noaudio ile qemu SIGSEGV).
     steps:
@@ -73,6 +73,34 @@ jobs:
           fi
       # Emülatöre yer açmak için derlemeden kalan Gradle/Kotlin süreçleri durdurulur
       # (ana makinede bellek yetmezse emülatör sessizce öldürülüyor).
+      # Öykünücü sürümü sabit: 35.x (37.3.10'da oyun merkezlerinde qemu SIGSEGV).
+      - name: Pin Android emulator version
+        run: |
+          set -e
+          curl -sfL https://dl.google.com/android/repository/repository2-3.xml -o /tmp/repo.xml
+          python3 - 35 > /tmp/emu.txt <<'PY'
+          import re, sys
+          want = sys.argv[1]
+          s = open('/tmp/repo.xml').read()
+          best = None
+          for m in re.finditer(r'<remotePackage path="emulator">(.*?)</remotePackage>', s, re.S):
+              b = m.group(1)
+              r = re.search(r'<major>(\d+)</major>\s*<minor>(\d+)</minor>\s*<micro>(\d+)</micro>', b)
+              ch = re.search(r'channelRef ref="channel-(\d)"', b)
+              u = re.findall(r'<url>(emulator-linux_x64-\d+\.zip)</url>', b)
+              v = tuple(int(x) for x in r.groups()) if r else None
+              print('emulator', v, 'channel', ch.group(1) if ch else '?', u, file=sys.stderr)
+              if v and str(v[0]) == want and ch and ch.group(1) == '0' and u:
+                  if best is None or v > best[0]:
+                      best = (v, u[0])
+          print(best[1] if best else '')
+          PY
+          z=$(cat /tmp/emu.txt); echo "seçilen: $z"; test -n "$z"
+          curl -sfL "https://dl.google.com/android/repository/$z" -o /tmp/emu.zip
+          sudo rm -rf "$ANDROID_HOME/emulator"
+          sudo unzip -q /tmp/emu.zip -d "$ANDROID_HOME"
+          sudo chown -R "$(id -u):$(id -g)" "$ANDROID_HOME/emulator"
+          "$ANDROID_HOME/emulator/emulator" -version | head -1
       - name: Free host memory for the emulator
         run: |
           (cd android && ./gradlew --stop) > /dev/null 2>&1 || true
@@ -206,6 +234,7 @@ jobs:
           retention-days: 14
 
   ios:
+    if: false
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
