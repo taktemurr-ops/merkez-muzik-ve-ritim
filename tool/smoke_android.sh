@@ -114,7 +114,7 @@ for p in com.google.android.gm com.google.android.youtube com.google.android.app
   T 20 adb shell pm disable-user --user 0 "$p" > /dev/null 2>&1 || true
 done
 T 20 adb shell getprop ro.debuggable
-T 20 adb shell "echo '_ --disable-gpu --disable-gpu-compositing' > /data/local/tmp/webview-command-line" || true
+T 20 adb shell "echo '_ --use-gl=angle --use-angle=swiftshader' > /data/local/tmp/webview-command-line" || true
 T 20 adb shell cat /data/local/tmp/webview-command-line || true
 T 240 adb install -r -g "$APK" || hang "install"
 T 30 adb logcat -c || true
